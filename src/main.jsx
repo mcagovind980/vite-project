@@ -2,15 +2,19 @@
 
 import { createRoot } from 'react-dom/client'
 
-import './in.css'
+// import './in.css'
+import './Employee.css'
 
-import App2 from './App2.jsx'
+// import App2 from './App2.jsx'
+// import Demo from './Pages/Demo'
+import Employee from './Employee'
+
 
 createRoot(document.getElementById('root')).render
 (
 
-<App2/>
- 
+
+ <Employee/>
 )
 
 //where to show 

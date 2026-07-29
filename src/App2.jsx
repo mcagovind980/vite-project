@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { createContext, useRef, useEffect, useState } from "react";
 import App2 from "./App2.jsx"
 // import { createRoot } from "react-dom/client";
 
@@ -483,3 +483,146 @@ import App2 from "./App2.jsx"
 // export default Timer
 
 
+// function Counter()
+// {
+//   const [count,setCount]=useState(0)
+//   const [calculation,setCalculation]=useState(0);
+//   useEffect(()=>
+//   {
+//     setCalculation(()=>count*2)
+//   },[count])
+// return (
+
+//   <>
+//   <p> Count: {count}</p>
+//   <button onClick={()=>
+//     setCount((c)=>c+1)}>+++</button>
+//   <p> Calcultion: {calculation}</p>
+//   </>
+// )
+// }
+// export default Counter
+
+// function Counter()
+// {
+//   const[count,setCount]=useState(0)
+//   return (
+
+//     <>
+//     <p>
+//       Count:{count}
+//       </p>
+// <button onClick={()=>setCount((c)=>c+1)}>+++</button>
+
+//     <p> Cal {count*2}</p>
+//     </>
+//   )
+// }
+
+// const UserContext=createContext();
+// function Component1()
+// {
+//   const [user,setUser]=useState("Linus1");
+// return (
+//   <UserContext.Provider value={user}>
+// <h1>{`hello ${user}`}</h1>
+// <Component2/>
+
+//   </UserContext.Provider>
+// )
+// function Component2()
+// {
+//   return (
+//     <>
+//     <h1>
+//       Component2
+//    </h1>
+
+// <Component3/>
+//     </>
+//   )
+// }
+
+// function Component3()
+// {
+//   const user=useContext(UserContext)
+//   return (
+//     <>
+//     <h1>
+//       Component 3
+//     </h1>
+//     <h2>{`Hello ${user} again`}</h2>
+//     </>
+//   )
+// }
+// }
+
+// export default Component1
+
+
+
+
+
+// const UserContext=createContext()
+// function Component1()
+// {
+//   const [user,setuser]=useState("Linu1")
+
+// return(
+
+//   <>
+//   <UserContext.Provider value={user}>
+//     <h2>{`Hello ${user} again`}</h2>
+// <Component2></Component2>
+//   </UserContext.Provider>
+  
+//   </>
+// )
+// }
+// function Component2()
+// {
+//   return(
+//     <><h1>Component2</h1>
+//     <Component3></Component3>
+//     </>
+//   )
+
+  
+// }
+// function Component3()
+// {
+//    const user=useContext(UserContext)
+
+//   return(
+//     <><h1>Component3</h1>
+
+//     <h2>Hello {user} again </h2>
+
+//     </>
+//   )
+
+  
+// }
+
+// export default Component1
+
+
+
+function Co()
+{
+  const [inputValue,setInputValue]=useState("")
+  const count=useRef(0)
+useEffect(()=>{
+  count.current=count.current+1;
+})
+return (<>
+<p>Type in the input field </p>
+<input type="text"
+value={inputValue}
+onChange={(e)=>setInputValue(e.target.value)}
+/>
+<h1>Render Count: {count.current}</h1>
+<h1>Value: {inputValue}</h1>
+</>)
+}
+export default Co
