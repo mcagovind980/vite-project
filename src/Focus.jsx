@@ -91,10 +91,23 @@ export default Maths
 // }
 
 
+// function Maths()
+// {
+//     const k=[23,34,45,6,1]
+//     k.sort((a,b)=>a-b)
+
+//     return(
+        
+//         <>
+//         <h1>{k.map((p)=>p)}</h1>
+//         </>
+//     )
+// }
+
 function Maths()
 {
-    const k=[23,34,45,6,1]
-    k.sort((a,b)=>a-b)
+    const k=[23,34,45,6,145]
+    k.reverse()
 
     return(
         
