@@ -91,16 +91,16 @@ export default Maths
 // }
 
 
-// function Maths()
-// {
-//     const k=[23,34,45,6,1]
-//     k.sort((a,b)=>a-b)
+function Maths()
+{
+    const k=[23,34,45,6,1]
+    k.sort((a,b)=>a-b)
 
-//     return(
+    return(
         
-//         <>
-//         <h1>{k.map((p)=>p)}</h1>
-//         </>
-//     )
-// }
+        <>
+        <h1>{k.map((p)=>p)}</h1>
+        </>
+    )
+}
 
