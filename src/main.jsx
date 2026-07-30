@@ -6,15 +6,16 @@ import { createRoot } from 'react-dom/client'
 import './Employee.css'
 
 // import App2 from './App2.jsx'
-// import Demo from './Pages/Demo'
-import Employee from './Employee'
+import Demo from './Pages/Demo'
+import Focus from './Focus'
+// import Employee from './Employee'
 
 
 createRoot(document.getElementById('root')).render
 (
-
-
- <Employee/>
+<Focus/>
+//<Demo/>
+// <Employee/>
 )
 
 //where to show 

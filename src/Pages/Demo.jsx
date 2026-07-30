@@ -10,7 +10,7 @@ function Demo()
 {
     return(
         <>
-        <BrowserRouter>
+        <BrowserRouter >
         <nav>
 <Link to="/Home">Home</Link> 
 
