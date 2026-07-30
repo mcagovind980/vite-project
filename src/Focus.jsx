@@ -104,16 +104,110 @@ export default Maths
 //     )
 // }
 
+// function Maths()
+// {
+//     const k=[23,34,45,6,145]
+//     k.reverse()
+
+//     return(
+        
+//         <>
+//         <h1>{k.map((p)=>p)}</h1>
+//         </>
+//     )
+// }
+
+
 function Maths()
 {
-    const k=[23,34,45,6,145]
-    k.reverse()
+    // const k=[23,34,45,6,145]
+    // const k=Math.ceil(4.1)
+    // const k=Math.trunc(4.1)
+    // const k=Math.sqrt(41)
+    const k=Math.pow(2,4)
 
     return(
         
         <>
-        <h1>{k.map((p)=>p)}</h1>
+        <h1>{k}</h1>
         </>
     )
 }
+
+// function Maths()
+// {
+//     // const k=[23,34,45,6,145]
+//     const k=Math.floor(4.9)
+
+//     return(
+        
+//         <>
+//         <h1>{k}</h1>
+//         </>
+//     )
+// }
+
+// function Maths()
+// {
+//     // const k=[23,34,45,6,145]
+//     const k=Math.round(40)
+
+//     return(
+        
+//         <>
+//         <h1>{k}</h1>
+//         </>
+//     )
+// }
+
+// function Maths()
+// {
+//     const k=[23,34,45,6,145]
+//     k.pop()
+
+//     return(
+        
+//         <>
+//         <h1>{k.map((p)=>p)}</h1>
+//         </>
+//     )
+// }
+// function Maths()
+// {
+//     const k=[23,34,45,6,145]
+//     k.push(3)
+
+//     return(
+        
+//         <>
+//         <h1>{k.map((p)=>p)}</h1>
+//         </>
+//     )
+// }
+
+// function Maths()
+// {
+//     const k=[23,34,45,6,145]
+//    const t= k.slice(1,3)
+
+//     return(
+        
+//         <>
+//         <h1>{t.map((p)=>p)}</h1>
+//         </>
+//     )
+// }
+
+// function Maths()
+// {
+//     const k=[23,34,45,6,145]
+//    const t= k.slice(2,5)
+
+//     return(
+        
+//         <>
+//         <h1>{t.map((p)=>p)}</h1>
+//         </>
+//     )
+// }
 
