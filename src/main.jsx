@@ -1,30 +1,20 @@
-// import { StrictMode } from 'react' do bar chlega devoloper mode strict mode
+import ReactDOM from "react-dom/client";
+import Shop from "./shopping/Shop";
+import "./Ap.css"
+import Demo from "./DEmo.jsx"
+import { ThemeProvider } from "./shopping/ThemeContext";
+import { UserProvider } from "./shopping/UserContext";
+import { CartProvider } from "./shopping/CartContext";
 
-import { createRoot } from 'react-dom/client'
+ReactDOM.createRoot(document.getElementById("root")).render(
+//   <ThemeProvider>
+//     <UserProvider>
+//       <CartProvider>
+//         <Shop />
+//       </CartProvider>
+//     </UserProvider>
+//   </ThemeProvider>
+// );
 
-// import './in.css'
-import './Employee.css'
-
-// import App2 from './App2.jsx'
-import Demo from './Pages/Demo'
-import Focus from './Focus'
-// import Employee from './Employee'
-
-
-createRoot(document.getElementById('root')).render
-(
-<Focus/>
-//<Demo/>
-// <Employee/>
+<Demo/>
 )
-
-//where to show 
-//what to show 
-//componanent <App/>
-
-
-// 
-
-
-
-

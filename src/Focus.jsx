@@ -1,5 +1,7 @@
 // import { useRef } from "react";
 
+import { useState } from "react"
+
 // function Focus()
 // {
 //     const el=useRef();
@@ -18,7 +20,7 @@
 // )
 
 // }
-export default Maths
+// export default Maths
 //  function Maths()
 //  {
 //     const  fruit=[2,23,7]
@@ -118,21 +120,24 @@ export default Maths
 // }
 
 
-function Maths()
-{
-    // const k=[23,34,45,6,145]
-    // const k=Math.ceil(4.1)
-    // const k=Math.trunc(4.1)
-    // const k=Math.sqrt(41)
-    const k=Math.pow(2,4)
+// function Maths()
+// {
+//     // const k=[23,34,45,6,145]
+//     // const k=Math.ceil(4.1)
+//     // const k=Math.trunc(4.1)
+//     // const k=Math.sqrt(41)
+//     // const k=Math.pow(2,4)
+//     // const k=Math.max(23,34,45,6,145)
+//     // const k=Math.min(23,34,45,6,145)
+//     // const k=Math.random()
 
-    return(
+//     return(
         
-        <>
-        <h1>{k}</h1>
-        </>
-    )
-}
+//         <>
+//         <h1>{k}</h1>
+//         </>
+//     )
+// }
 
 // function Maths()
 // {
@@ -211,3 +216,152 @@ function Maths()
 //     )
 // }
 
+// function App4()
+// {
+// return (
+//     <>
+//     <h1>Hello REact</h1>
+//     </>
+// )
+// }
+export default App4
+
+// function Header()
+// {
+// return (
+//     <>
+//     <h1>Header REact</h1>
+//     </>
+// )
+// }
+// function Footer()
+// {
+//     return (<>
+//     <h1>hello Footer</h1>
+//     </>)
+// }
+
+// function App4()
+// {
+//     return(
+
+//         <>
+//         <Footer/>
+//         <Header/>
+//         </>
+//     )
+// }
+
+// function Student(props)
+// {
+//     return(
+//         <h2>Name:{props.name}</h2>
+//     )
+// }
+// function App4()
+// {
+//     return(
+//         <>
+//         <Student name="Govind"/>
+//         </>
+//     )
+// }
+
+// function Goal(props)
+// {
+//     return(
+// props.isGoal ? <h1>Goal</h1> :<h1>Missed</h1>
+//     )
+// }
+// function App4()
+// {
+//     return(
+//         <>
+//         <Goal isGoal={true}/>
+//         </>
+//     )
+// }
+
+//  function show()
+//         {
+//             alert("button clicked")
+    
+//         }
+// function App4()
+//     {
+       
+
+//         return <button onClick={show}>Click</button>
+//     }
+
+
+// function App4()
+// {
+//     const [count,setCount]=useState(0);
+    
+
+//     function sh()
+//     {
+//          return setCount(count+1)
+//     }
+//     return (
+
+//         <>
+//         <h1>{count}</h1>
+
+//         <button onClick={sh}>Increment</button>
+//         </>
+//     )
+// }
+
+
+// function App4()
+// {
+//     const [name,setName]=useState(0);
+//     return(
+
+//         <>
+//         <input value={name}
+//         onChange={(e)=>setName(e.target.value)}
+// />        
+// <h1 >{name}</h1>
+//         </>
+//     )
+// }
+
+
+function App4()
+{
+    const [check,setCheck]=useState("")
+return(
+<>
+<select onChange={(e)=>setCheck(e.target.value)}>
+    <option>Delhi</option>
+    <option>Delhi1</option>
+    <option>Delhi2</option>
+    <option>Delhi3</option>
+</select>
+</>
+
+)
+
+
+}
+
+// function App4()
+// {
+//     const [check,setCheck]=useState(false)
+// return(
+// <>
+// <input type="radio"
+// value="k"
+// onChange={(e)=>setCheck(e.target.value)}
+// />
+// <h1>{check ?" checked":"Unchecked"}</h1>
+// <h1>{check}</h1>
+// </>
+
+// )
+
+
+// }
